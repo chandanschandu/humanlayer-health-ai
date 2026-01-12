@@ -1,6 +1,6 @@
 # HumanLayer Health AI
 
-## A Unified AI Avatar–Driven Multimodal Patient Intelligence Engine for Preventive & Predictive Care
+## AI Avatar Multimodal Patient Intelligence Engine for Preventive & Predictive Care
 
 **Team:** HumanLayer Health AI  
 **Hackathon Project:** Transforming fragmented, reactive healthcare into continuous, predictive, and patient-centric care.
